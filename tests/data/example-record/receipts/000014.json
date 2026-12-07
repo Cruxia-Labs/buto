@@ -1,0 +1,118 @@
+{
+ "schema_version": "action-receipt/v0",
+ "receipt_id": "4fee386e-cb8b-9a60-3c51-68be1622877c",
+ "created_at": "2026-01-01T00:00:15Z",
+ "chain": {
+  "prev_receipt_hash": "sha256:fbead6c55f4d4164d720f082746c34f31267beffb15cfe1d3ba06525c8d815f2",
+  "chain_root_hash": "sha256:4bd69ad82a112d691468781922d962526cfc9182284c42f896e114de0f696055",
+  "sequence_number": 14
+ },
+ "pre_state_root": "sha256:c8f3b01eb502a618413b1b0efc5b2669dd70eecb1c1433e5499d3920b711f3b3",
+ "post_state_root": "sha256:c8f3b01eb502a618413b1b0efc5b2669dd70eecb1c1433e5499d3920b711f3b3",
+ "action": {
+  "tool": "buto/run.train",
+  "asserts": {
+   "e2.train.batches_key": "30bf53c1944459e58388534c65afd495177ceaa8637f0f90afcd48e1aae94aa0",
+   "e2.train.child": "sha256:a6b7c217099c7ee878e9d1f0d5801358c91775e9048e051406b9a1ff18771f89",
+   "e2.train.loss_first": "0.0009654038981831592",
+   "e2.train.loss_last": "0.0011149990465411249",
+   "e2.train.losses": "sha256:78baf71df2935241aab5ad0bdc0f21ebba2fcc30fb7d356040a2c05b4df8ed29",
+   "e2.train.worlds_key": "d508c991ba0b100dc8057401f09a6cbc1b698c5a060c293689d34cfd8bf247d0",
+   "runtime.numpy": "2.5.4",
+   "runtime.platform": "Darwin-arm64",
+   "runtime.python": "3.12.4"
+  },
+  "resource": "buto-record/1/00000000000000000000000000000001/14"
+ },
+ "action_binding": {
+  "tool": "buto/run.train",
+  "args_hash": "sha256:0ec455758bbaf970ef2a5f9b3792eeb503779843dec993c0dac4fc7530a119b1",
+  "resource": "buto-record/1/00000000000000000000000000000001/14"
+ },
+ "beliefs": [
+  {
+   "belief_id": "e2.train.batches_key",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.train.batches_key",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "30bf53c1944459e58388534c65afd495177ceaa8637f0f90afcd48e1aae94aa0"
+  },
+  {
+   "belief_id": "e2.train.child",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.train.child",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "sha256:a6b7c217099c7ee878e9d1f0d5801358c91775e9048e051406b9a1ff18771f89"
+  },
+  {
+   "belief_id": "e2.train.loss_first",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.train.loss_first",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "0.0009654038981831592"
+  },
+  {
+   "belief_id": "e2.train.loss_last",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.train.loss_last",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "0.0011149990465411249"
+  },
+  {
+   "belief_id": "e2.train.losses",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.train.losses",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "sha256:78baf71df2935241aab5ad0bdc0f21ebba2fcc30fb7d356040a2c05b4df8ed29"
+  },
+  {
+   "belief_id": "e2.train.worlds_key",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.train.worlds_key",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "d508c991ba0b100dc8057401f09a6cbc1b698c5a060c293689d34cfd8bf247d0"
+  }
+ ],
+ "decision": {
+  "verdict": "ALLOW",
+  "reason_code": "COHERENT",
+  "conflicting_belief_id": null,
+  "entity": null,
+  "current": null,
+  "proposed": null
+ },
+ "coverage": {
+  "certified_modules": [
+   "buto-record/1"
+  ],
+  "exclusions": [
+   "scientific_validity",
+   "operator_identity",
+   "investigator_identity",
+   "machine_identity",
+   "wall_clock_time",
+   "record_completeness"
+  ]
+ },
+ "operator_version": "buto/0.2.0",
+ "key_tier": "ephemeral",
+ "verification_tier": "local",
+ "witnesses": [],
+ "signature": {
+  "algorithm": "ed25519",
+  "public_key": "YLwIdHrzThXLkllnyNNVLiZCmHsV-21GLFDg8Fezt0U",
+  "signature": "BQ_bIvhcYyzahjD7f8XGsgYog5MNQ7E46k8cWFpVa_XoyYZL2eFXuOMuSvesbneV81x79kZW1sr5ct_HXUhtAQ"
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "schema_version": "action-receipt/v0",
+ "receipt_id": "1ec005ce-d763-c897-0da3-3e1b0582bc07",
+ "created_at": "2026-01-01T00:00:19Z",
+ "chain": {
+  "prev_receipt_hash": "sha256:a553293861a5106fdb2abb3a38ce49d0a18349e0182b15cbf57c3f92e5f6d7b3",
+  "chain_root_hash": "sha256:4bd69ad82a112d691468781922d962526cfc9182284c42f896e114de0f696055",
+  "sequence_number": 18
+ },
+ "pre_state_root": "sha256:3ffaa04c53fdc3fa03d3e7c6366fa6058fb56f451f2bd09650adc9a993b0653b",
+ "post_state_root": "sha256:3ffaa04c53fdc3fa03d3e7c6366fa6058fb56f451f2bd09650adc9a993b0653b",
+ "action": {
+  "tool": "buto/result.deliver",
+  "asserts": {
+   "e2.result.direction": "higher",
+   "e2.result.prediction_held": "no",
+   "e2.result.to": "scripted/1",
+   "e2.result.worlds_child_better": "51"
+  },
+  "resource": "buto-record/1/00000000000000000000000000000001/18"
+ },
+ "action_binding": {
+  "tool": "buto/result.deliver",
+  "args_hash": "sha256:01681cfbbf1698e78b6523d55fceb1c237d0d3718a43f242f4c9059f37fbb9b3",
+  "resource": "buto-record/1/00000000000000000000000000000001/18"
+ },
+ "beliefs": [
+  {
+   "belief_id": "e2.result.direction",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.result.direction",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "higher"
+  },
+  {
+   "belief_id": "e2.result.prediction_held",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.result.prediction_held",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "no"
+  },
+  {
+   "belief_id": "e2.result.to",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.result.to",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "scripted/1"
+  },
+  {
+   "belief_id": "e2.result.worlds_child_better",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.result.worlds_child_better",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "51"
+  }
+ ],
+ "decision": {
+  "verdict": "ALLOW",
+  "reason_code": "COHERENT",
+  "conflicting_belief_id": null,
+  "entity": null,
+  "current": null,
+  "proposed": null
+ },
+ "coverage": {
+  "certified_modules": [
+   "buto-record/1"
+  ],
+  "exclusions": [
+   "scientific_validity",
+   "operator_identity",
+   "investigator_identity",
+   "machine_identity",
+   "wall_clock_time",
+   "record_completeness"
+  ]
+ },
+ "operator_version": "buto/0.2.0",
+ "key_tier": "ephemeral",
+ "verification_tier": "local",
+ "witnesses": [],
+ "signature": {
+  "algorithm": "ed25519",
+  "public_key": "YLwIdHrzThXLkllnyNNVLiZCmHsV-21GLFDg8Fezt0U",
+  "signature": "bG9RM_wGXy9AjdO5dOAhkAYE-4WdWAmEtpnMCknHvmSRxVm8EnM9VMVDzcOswZUGjqahXsJRHlCfrtUPsoLAAQ"
+ }
+}

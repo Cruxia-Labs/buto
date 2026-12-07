@@ -1,0 +1,66 @@
+{
+ "schema_version": "action-receipt/v0",
+ "receipt_id": "ea84659c-22c9-9800-aa11-cff98092dbaa",
+ "created_at": "2026-01-01T00:00:11Z",
+ "chain": {
+  "prev_receipt_hash": "sha256:e308b9794f35f82c909b1f66ca5982430087b933053f14e2550b30931c5e258a",
+  "chain_root_hash": "sha256:4bd69ad82a112d691468781922d962526cfc9182284c42f896e114de0f696055",
+  "sequence_number": 10
+ },
+ "pre_state_root": "sha256:cc19495339d82d9911d46326fea129ba30df53b8c734233dfa3848928433e1e1",
+ "post_state_root": "sha256:cc19495339d82d9911d46326fea129ba30df53b8c734233dfa3848928433e1e1",
+ "action": {
+  "tool": "buto/operator.join",
+  "asserts": {
+   "join.head": "sha256:e308b9794f35f82c909b1f66ca5982430087b933053f14e2550b30931c5e258a",
+   "join.name": "second"
+  },
+  "resource": "buto-record/1/00000000000000000000000000000001/10"
+ },
+ "action_binding": {
+  "tool": "buto/operator.join",
+  "args_hash": "sha256:99c1066a07d1c6214f3a44c7b7ac880ebf462134e9b060e4ab64fb388e58fdc4",
+  "resource": "buto-record/1/00000000000000000000000000000001/10"
+ },
+ "beliefs": [
+  {
+   "belief_id": "join.head",
+   "belief_class": "CERTIFIED",
+   "entity": "join.head",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "sha256:e308b9794f35f82c909b1f66ca5982430087b933053f14e2550b30931c5e258a"
+  }
+ ],
+ "decision": {
+  "verdict": "ALLOW",
+  "reason_code": "COHERENT",
+  "conflicting_belief_id": null,
+  "entity": null,
+  "current": null,
+  "proposed": null
+ },
+ "coverage": {
+  "certified_modules": [
+   "buto-record/1"
+  ],
+  "exclusions": [
+   "scientific_validity",
+   "operator_identity",
+   "investigator_identity",
+   "machine_identity",
+   "wall_clock_time",
+   "record_completeness"
+  ]
+ },
+ "operator_version": "buto/0.2.0",
+ "key_tier": "ephemeral",
+ "verification_tier": "local",
+ "witnesses": [],
+ "signature": {
+  "algorithm": "ed25519",
+  "public_key": "YLwIdHrzThXLkllnyNNVLiZCmHsV-21GLFDg8Fezt0U",
+  "signature": "EHcqy5kRPo5LUwK3D79KHIy380at2X7z6UgBNgppyU4RZq0Yh6_xItBEEXRecb-Ua6u_A-BDbMmqkI2ls-TnAg"
+ }
+}

@@ -1,0 +1,20 @@
+buto
+Copyright 2026 Cruxia
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Every entry of a buto record is an ER1 v1 receipt. The receipt format and its
+reference verifier are a separate Apache-2.0 project:
+
+    er1-spec     https://github.com/Cruxia-Labs/er1-spec
+    er1-verify   https://pypi.org/project/er1-verify/
+
+The Python checker installs `er1-verify` as a dependency and calls it unchanged.
+
+The second checker (src/buto/checker/buto_check.mjs) uses the published JavaScript
+verifier of the same receipt format for the receipt layer. That one file is carried
+unchanged:
+
+    src/buto/checker/er1_verify.mjs
+    from er1-spec 1.0.1, Apache-2.0
+    SHA-256 d950e251bbe05c300cd627f13d0d66a427c1ed96b8b5bb3087494e9fcd2fd152

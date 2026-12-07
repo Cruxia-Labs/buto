@@ -1,0 +1,18 @@
+dist/
+build/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+buto-episode*/
+buto-episode*.zip
+.DS_Store
+
+# Local tool state. Nothing under this folder is ever committed or packaged.
+/.sagrada/
+
+# private half of the repo operator key — signing continuity depends on
+# this staying local. The public half (.sagrada/operator_key.pub) SHOULD be committed.
+/.sagrada/operator_key
+!/.sagrada/operator_key.pub

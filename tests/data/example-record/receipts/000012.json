@@ -1,0 +1,198 @@
+{
+ "schema_version": "action-receipt/v0",
+ "receipt_id": "0c0089ed-813a-6e98-63f4-fe7c30693e8a",
+ "created_at": "2026-01-01T00:00:13Z",
+ "chain": {
+  "prev_receipt_hash": "sha256:c534d1c3c3b6f7dfd2505891c2be86f2faa29c06a4d65dc6b49732d8aa61f77b",
+  "chain_root_hash": "sha256:4bd69ad82a112d691468781922d962526cfc9182284c42f896e114de0f696055",
+  "sequence_number": 12
+ },
+ "pre_state_root": "sha256:fa6b5b6700504ea6c53e9c99c43b994fb513efe0f147b32c186b8993fc2bc3b8",
+ "post_state_root": "sha256:fa6b5b6700504ea6c53e9c99c43b994fb513efe0f147b32c186b8993fc2bc3b8",
+ "action": {
+  "tool": "buto/episode.open",
+  "asserts": {
+   "check.reply": "pass",
+   "e2.plan.experiment": "hot",
+   "e2.plan.intervention": "Train 4,096 more steps with a learning rate three times as large.",
+   "e2.plan.metric": "post_edit_mse",
+   "e2.plan.parent": "sha256:66f4f17db8d28fd3ddcffee00c56b46b42ee90e0d00c551a50ddb204944d1ef4",
+   "e2.plan.parent_name": "e1.child",
+   "e2.plan.question": "On fresh worlds with 32 edits each, is the child's error lower than the unchanged parent's?",
+   "e2.plan.test_horizon": "32",
+   "e2.plan.test_worlds": "256",
+   "e2.plan.train_batch": "64",
+   "e2.plan.train_horizon": "2",
+   "e2.plan.train_lr": "0.003",
+   "e2.plan.train_updates": "4096",
+   "e2.plan.train_worlds": "4096",
+   "mind.id": "scripted/1",
+   "mind.prompt": "sha256:2b46fa86fb374761b5e7c91bc1d0af9ba07316dfa41551c990ae8283d8b033dc",
+   "mind.reply": "sha256:944eb7f2b1dd41695b54b003dcdd98434e18b5a51b29fe96a0c167e6d01540f9"
+  },
+  "resource": "buto-record/1/00000000000000000000000000000001/12"
+ },
+ "action_binding": {
+  "tool": "buto/episode.open",
+  "args_hash": "sha256:ff69d6c69964cd0b0e57539ec99e5bdd0255d1e142348f3dccc08a78f59e9ea8",
+  "resource": "buto-record/1/00000000000000000000000000000001/12"
+ },
+ "beliefs": [
+  {
+   "belief_id": "check.reply",
+   "belief_class": "CERTIFIED",
+   "entity": "check.reply",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "pass"
+  },
+  {
+   "belief_id": "e2.plan.experiment",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.plan.experiment",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "hot"
+  },
+  {
+   "belief_id": "e2.plan.intervention",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.plan.intervention",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "Train 4,096 more steps with a learning rate three times as large."
+  },
+  {
+   "belief_id": "e2.plan.metric",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.plan.metric",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "post_edit_mse"
+  },
+  {
+   "belief_id": "e2.plan.parent",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.plan.parent",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "sha256:66f4f17db8d28fd3ddcffee00c56b46b42ee90e0d00c551a50ddb204944d1ef4"
+  },
+  {
+   "belief_id": "e2.plan.parent_name",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.plan.parent_name",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "e1.child"
+  },
+  {
+   "belief_id": "e2.plan.question",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.plan.question",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "On fresh worlds with 32 edits each, is the child's error lower than the unchanged parent's?"
+  },
+  {
+   "belief_id": "e2.plan.test_horizon",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.plan.test_horizon",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "32"
+  },
+  {
+   "belief_id": "e2.plan.test_worlds",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.plan.test_worlds",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "256"
+  },
+  {
+   "belief_id": "e2.plan.train_batch",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.plan.train_batch",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "64"
+  },
+  {
+   "belief_id": "e2.plan.train_horizon",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.plan.train_horizon",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "2"
+  },
+  {
+   "belief_id": "e2.plan.train_lr",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.plan.train_lr",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "0.003"
+  },
+  {
+   "belief_id": "e2.plan.train_updates",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.plan.train_updates",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "4096"
+  },
+  {
+   "belief_id": "e2.plan.train_worlds",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.plan.train_worlds",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "4096"
+  }
+ ],
+ "decision": {
+  "verdict": "ALLOW",
+  "reason_code": "COHERENT",
+  "conflicting_belief_id": null,
+  "entity": null,
+  "current": null,
+  "proposed": null
+ },
+ "coverage": {
+  "certified_modules": [
+   "buto-record/1"
+  ],
+  "exclusions": [
+   "scientific_validity",
+   "operator_identity",
+   "investigator_identity",
+   "machine_identity",
+   "wall_clock_time",
+   "record_completeness"
+  ]
+ },
+ "operator_version": "buto/0.2.0",
+ "key_tier": "ephemeral",
+ "verification_tier": "local",
+ "witnesses": [],
+ "signature": {
+  "algorithm": "ed25519",
+  "public_key": "YLwIdHrzThXLkllnyNNVLiZCmHsV-21GLFDg8Fezt0U",
+  "signature": "mku3-FLRbAZIaeZ493dLaSgBekjAa5D_bsDPX8Z9QFMrQxRo6fhTW0FO2CfjhWzN2bf7tPl9y6Z9jdkEmghcBg"
+ }
+}

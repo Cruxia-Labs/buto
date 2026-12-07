@@ -1,0 +1,41 @@
+# SPDX-License-Identifier: Apache-2.0
+# Manual release. It runs only when a person starts it, and the `pypi` environment asks a
+# reviewer to approve. A package index keeps every version for ever, so the audit runs on
+# the exact files that are uploaded, before the upload.
+# Every action is pinned by commit. Before the first use: add the private leak list as the
+# secret BUTO_DENY_LIST.
+name: publish
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+        with:
+          fetch-depth: 0
+      - uses: astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86  # v5
+      - name: Build once
+        run: uv build
+      - name: Leak gate over the tree and over every blob in history
+        env:
+          BUTO_DENY_LIST: ${{ secrets.BUTO_DENY_LIST }}
+        run: |
+          printf '%s\n' "$BUTO_DENY_LIST" > "$RUNNER_TEMP/deny.txt"
+          python3 scripts/scrub_gate.py --deny-file "$RUNNER_TEMP/deny.txt" --require-deny-file
+          python3 scripts/scrub_gate.py --deny-file "$RUNNER_TEMP/deny.txt" --require-deny-file --history
+          python3 scripts/audit_dists.py --deny-file "$RUNNER_TEMP/deny.txt"
+      - name: The built wheel runs the demo and passes its own check
+        run: |
+          uvx --from dist/*.whl buto demo
+          uvx --from dist/*.whl buto verify
+      - name: Upload exactly the audited files
+        uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086  # release/v1
+        with:
+          attestations: true

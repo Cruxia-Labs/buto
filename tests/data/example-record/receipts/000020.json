@@ -1,0 +1,76 @@
+{
+ "schema_version": "action-receipt/v0",
+ "receipt_id": "1dbf8927-f72d-fa4b-c057-ab90100f92c0",
+ "created_at": "2026-01-01T00:00:21Z",
+ "chain": {
+  "prev_receipt_hash": "sha256:f7ab52ccae4c8a1e55d5d1b9acebda1e88fd5d601957f111dc690f97851add70",
+  "chain_root_hash": "sha256:4bd69ad82a112d691468781922d962526cfc9182284c42f896e114de0f696055",
+  "sequence_number": 20
+ },
+ "pre_state_root": "sha256:38d19f68596d87c8c1294a28cab730853654469cb0ea21219aacf84b92254a81",
+ "post_state_root": "sha256:38d19f68596d87c8c1294a28cab730853654469cb0ea21219aacf84b92254a81",
+ "action": {
+  "tool": "buto/claim.make",
+  "asserts": {
+   "claim.by": "a careful reader",
+   "e1.plan.test_worlds": "256",
+   "e2.result.prediction_held": "no"
+  },
+  "resource": "buto-record/1/00000000000000000000000000000001/20"
+ },
+ "action_binding": {
+  "tool": "buto/claim.make",
+  "args_hash": "sha256:9dcedc0f5a8796e0292f238926a20cc79a589dbf2e02667fa93177094c4a8a68",
+  "resource": "buto-record/1/00000000000000000000000000000001/20"
+ },
+ "beliefs": [
+  {
+   "belief_id": "e1.plan.test_worlds",
+   "belief_class": "CERTIFIED",
+   "entity": "e1.plan.test_worlds",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "256"
+  },
+  {
+   "belief_id": "e2.result.prediction_held",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.result.prediction_held",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "no"
+  }
+ ],
+ "decision": {
+  "verdict": "ALLOW",
+  "reason_code": "COHERENT",
+  "conflicting_belief_id": null,
+  "entity": null,
+  "current": null,
+  "proposed": null
+ },
+ "coverage": {
+  "certified_modules": [
+   "buto-record/1"
+  ],
+  "exclusions": [
+   "scientific_validity",
+   "operator_identity",
+   "investigator_identity",
+   "machine_identity",
+   "wall_clock_time",
+   "record_completeness"
+  ]
+ },
+ "operator_version": "buto/0.2.0",
+ "key_tier": "ephemeral",
+ "verification_tier": "local",
+ "witnesses": [],
+ "signature": {
+  "algorithm": "ed25519",
+  "public_key": "YLwIdHrzThXLkllnyNNVLiZCmHsV-21GLFDg8Fezt0U",
+  "signature": "sMOKPuarb3y5ANAXp8YOteMw6FIXlwpOPIltekKEnWSBZo2_EQ2OsnBiaijxV3LxyxBCWLQZOlLyLgjes2jpCA"
+ }
+}

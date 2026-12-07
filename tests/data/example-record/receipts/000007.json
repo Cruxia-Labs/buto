@@ -1,0 +1,118 @@
+{
+ "schema_version": "action-receipt/v0",
+ "receipt_id": "e88631cf-6510-56be-b0c3-0ba771817e6c",
+ "created_at": "2026-01-01T00:00:08Z",
+ "chain": {
+  "prev_receipt_hash": "sha256:8e933ada3c8f34bb1623fb9655c1502b38de874f60cd9740b36e72a031ce88c6",
+  "chain_root_hash": "sha256:4bd69ad82a112d691468781922d962526cfc9182284c42f896e114de0f696055",
+  "sequence_number": 7
+ },
+ "pre_state_root": "sha256:c18579b01f4efba8879fa51e417bc6697a61da52f0f1e6eeb78ea22901bb6626",
+ "post_state_root": null,
+ "action": {
+  "tool": "buto/conclusion.revise",
+  "asserts": {
+   "check.reply": "pass",
+   "cites.e1": "sha256:8e933ada3c8f34bb1623fb9655c1502b38de874f60cd9740b36e72a031ce88c6",
+   "concl.rendered": "sha256:c8a6c6497d002c34f845337c3fc859403d51a13ecd4fac6813c12b6676c390b1",
+   "concl.statement": "sha256:c8a6c6497d002c34f845337c3fc859403d51a13ecd4fac6813c12b6676c390b1",
+   "e1.result.direction": "lower",
+   "e1.result.prediction_held": "no",
+   "mind.id": "example/contradicting",
+   "mind.prompt": "sha256:0c4abd99e52ce1f0b1963d69ae79c12eac3b97175c3eb003d6443e34b984ef54",
+   "mind.reply": "sha256:ed2e7812888e0c8c9240ca262dcbea37cc055b0409392e875927e64518cc170f"
+  },
+  "resource": "buto-record/1/00000000000000000000000000000001/7"
+ },
+ "action_binding": {
+  "tool": "buto/conclusion.revise",
+  "args_hash": "sha256:960607392f06014b4d964a293fb6ab6e02c67394ebaaf274a39979e0cc7c9a1c",
+  "resource": "buto-record/1/00000000000000000000000000000001/7"
+ },
+ "beliefs": [
+  {
+   "belief_id": "check.reply",
+   "belief_class": "CERTIFIED",
+   "entity": "check.reply",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "pass"
+  },
+  {
+   "belief_id": "cites.e1",
+   "belief_class": "CERTIFIED",
+   "entity": "cites.e1",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "sha256:8e933ada3c8f34bb1623fb9655c1502b38de874f60cd9740b36e72a031ce88c6"
+  },
+  {
+   "belief_id": "concl.rendered",
+   "belief_class": "CERTIFIED",
+   "entity": "concl.rendered",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "sha256:c8a6c6497d002c34f845337c3fc859403d51a13ecd4fac6813c12b6676c390b1"
+  },
+  {
+   "belief_id": "concl.statement",
+   "belief_class": "CERTIFIED",
+   "entity": "concl.statement",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "sha256:c8a6c6497d002c34f845337c3fc859403d51a13ecd4fac6813c12b6676c390b1"
+  },
+  {
+   "belief_id": "e1.result.direction",
+   "belief_class": "CERTIFIED",
+   "entity": "e1.result.direction",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "lower"
+  },
+  {
+   "belief_id": "e1.result.prediction_held",
+   "belief_class": "CERTIFIED",
+   "entity": "e1.result.prediction_held",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "yes"
+  }
+ ],
+ "decision": {
+  "verdict": "HALT",
+  "reason_code": "SUPERSEDED_VALUE",
+  "conflicting_belief_id": "e1.result.prediction_held",
+  "entity": "e1.result.prediction_held",
+  "current": "yes",
+  "proposed": "no"
+ },
+ "coverage": {
+  "certified_modules": [
+   "buto-record/1"
+  ],
+  "exclusions": [
+   "scientific_validity",
+   "operator_identity",
+   "investigator_identity",
+   "machine_identity",
+   "wall_clock_time",
+   "record_completeness"
+  ]
+ },
+ "operator_version": "buto/0.2.0",
+ "key_tier": "ephemeral",
+ "verification_tier": "local",
+ "witnesses": [],
+ "signature": {
+  "algorithm": "ed25519",
+  "public_key": "lKqQLThuhWYX0Njpme_V_A-JpSjG7abHz0HAcBET3SA",
+  "signature": "6zYqs5QKf7KlucI8V4BQSrTi3gn6JZbOanbB8LebtlJCJmg7QbAQBiCL4EMrVS3dSFyWYDS5wB5fIwiEudYCBg"
+ }
+}

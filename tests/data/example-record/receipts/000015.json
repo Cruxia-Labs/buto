@@ -1,0 +1,75 @@
+{
+ "schema_version": "action-receipt/v0",
+ "receipt_id": "f5a16873-02b9-0181-d5b0-fafd0bd9cacf",
+ "created_at": "2026-01-01T00:00:16Z",
+ "chain": {
+  "prev_receipt_hash": "sha256:3d32d7f11bf5afd909143e35c84fe647c558dbbcf6764323d921edc83e69e4ec",
+  "chain_root_hash": "sha256:4bd69ad82a112d691468781922d962526cfc9182284c42f896e114de0f696055",
+  "sequence_number": 15
+ },
+ "pre_state_root": "sha256:1f7aad3ce256f3e3f1533b2c2548f1620e894ee3b0f65b2134577d15fd46a848",
+ "post_state_root": "sha256:1f7aad3ce256f3e3f1533b2c2548f1620e894ee3b0f65b2134577d15fd46a848",
+ "action": {
+  "tool": "buto/draw.fresh",
+  "asserts": {
+   "e2.draw.digest": "sha256:5d4bc645d56a9c9507e0694c0254c85b5b69fcdcbbe034fa733db532d4c2fa95",
+   "e2.draw.key": "47108e221190fc0e2385c7d920335a4af1be4376462ac94e50c3999936c5686a"
+  },
+  "resource": "buto-record/1/00000000000000000000000000000001/15"
+ },
+ "action_binding": {
+  "tool": "buto/draw.fresh",
+  "args_hash": "sha256:fef72bd113501dbeb962e177b7f82e699ecd3dd41321b5f4ebf490a5746c3b0e",
+  "resource": "buto-record/1/00000000000000000000000000000001/15"
+ },
+ "beliefs": [
+  {
+   "belief_id": "e2.draw.digest",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.draw.digest",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "sha256:5d4bc645d56a9c9507e0694c0254c85b5b69fcdcbbe034fa733db532d4c2fa95"
+  },
+  {
+   "belief_id": "e2.draw.key",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.draw.key",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "47108e221190fc0e2385c7d920335a4af1be4376462ac94e50c3999936c5686a"
+  }
+ ],
+ "decision": {
+  "verdict": "ALLOW",
+  "reason_code": "COHERENT",
+  "conflicting_belief_id": null,
+  "entity": null,
+  "current": null,
+  "proposed": null
+ },
+ "coverage": {
+  "certified_modules": [
+   "buto-record/1"
+  ],
+  "exclusions": [
+   "scientific_validity",
+   "operator_identity",
+   "investigator_identity",
+   "machine_identity",
+   "wall_clock_time",
+   "record_completeness"
+  ]
+ },
+ "operator_version": "buto/0.2.0",
+ "key_tier": "ephemeral",
+ "verification_tier": "local",
+ "witnesses": [],
+ "signature": {
+  "algorithm": "ed25519",
+  "public_key": "YLwIdHrzThXLkllnyNNVLiZCmHsV-21GLFDg8Fezt0U",
+  "signature": "EGwyqW8HI6cq3eyHozj6k_FP8DK10-s5hOho-SvadH9577NbIQnQDN4oAPOoNje_nfVkzg93w4rGdiCeRPqFBg"
+ }
+}

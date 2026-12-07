@@ -1,0 +1,69 @@
+{
+ "schema_version": "action-receipt/v0",
+ "receipt_id": "e2d9b316-9ee7-04d7-386f-2edc7886f069",
+ "created_at": "2026-01-01T00:00:22Z",
+ "chain": {
+  "prev_receipt_hash": "sha256:47bd5f6b73ab34d8c1bdaef25320346f27d4ff5e486c60362d379ad728748666",
+  "chain_root_hash": "sha256:4bd69ad82a112d691468781922d962526cfc9182284c42f896e114de0f696055",
+  "sequence_number": 21
+ },
+ "pre_state_root": "sha256:541e10647a8ebec2a2e2bec36085002ed6e2cd300e9c13c2654ba1678d645934",
+ "post_state_root": null,
+ "action": {
+  "tool": "buto/episode.open",
+  "asserts": {
+   "check.reason": "a digit is typed outside a placeholder",
+   "check.reply": "fail",
+   "mind.id": "example/types-digits",
+   "mind.prompt": "sha256:3735109eb548ead42c0e5eefbd1f58ee0be5c42f3304b2b698e1e0c9113e4239",
+   "mind.reply": "sha256:aa87c430e249878e83304f993056ccea1db86c05ab7d583fd9c339e73d563de6"
+  },
+  "resource": "buto-record/1/00000000000000000000000000000001/21"
+ },
+ "action_binding": {
+  "tool": "buto/episode.open",
+  "args_hash": "sha256:adfbf50679b661121a03d5227ef1d31c52d491931707a7e0d597b0f546ce8ce3",
+  "resource": "buto-record/1/00000000000000000000000000000001/21"
+ },
+ "beliefs": [
+  {
+   "belief_id": "check.reply",
+   "belief_class": "CERTIFIED",
+   "entity": "check.reply",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "pass"
+  }
+ ],
+ "decision": {
+  "verdict": "HALT",
+  "reason_code": "SUPERSEDED_VALUE",
+  "conflicting_belief_id": "check.reply",
+  "entity": "check.reply",
+  "current": "pass",
+  "proposed": "fail"
+ },
+ "coverage": {
+  "certified_modules": [
+   "buto-record/1"
+  ],
+  "exclusions": [
+   "scientific_validity",
+   "operator_identity",
+   "investigator_identity",
+   "machine_identity",
+   "wall_clock_time",
+   "record_completeness"
+  ]
+ },
+ "operator_version": "buto/0.2.0",
+ "key_tier": "ephemeral",
+ "verification_tier": "local",
+ "witnesses": [],
+ "signature": {
+  "algorithm": "ed25519",
+  "public_key": "YLwIdHrzThXLkllnyNNVLiZCmHsV-21GLFDg8Fezt0U",
+  "signature": "EwaTSll1tU4XgAQwspl6Fr3NBEA9O8Ol1CYqb0S7tJu0jf3NcBmj7wpQmnM8bhxTLocso8IylmuwWzNvfn96Cg"
+ }
+}

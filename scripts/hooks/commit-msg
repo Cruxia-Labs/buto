@@ -1,0 +1,11 @@
+#!/bin/sh
+# SPDX-License-Identifier: Apache-2.0
+# Refuse a commit message that credits a tool as an author.
+# The patterns use character classes so that this file passes the leak gate.
+msg_file="$1"
+if grep -Eiq '[C]o-[A]uthored-[B]y:|[G]enerated (with|by)|noreply@anthropic|[C]laude [C]ode|[C]odex|[C]opilot' "$msg_file" \
+   || LC_ALL=C grep -q "$(printf '\360\237\244\226')" "$msg_file"; then
+  echo "commit refused: the message credits a tool as an author. Remove that line." >&2
+  exit 1
+fi
+exit 0

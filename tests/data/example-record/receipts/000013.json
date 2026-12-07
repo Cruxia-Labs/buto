@@ -1,0 +1,85 @@
+{
+ "schema_version": "action-receipt/v0",
+ "receipt_id": "2165aab8-b7a7-0955-bb28-bd6b15ee3373",
+ "created_at": "2026-01-01T00:00:14Z",
+ "chain": {
+  "prev_receipt_hash": "sha256:0c1819c2c07bb75b3ab7d567c6e432f56e0611b10d48842d166a448d8c7ccb35",
+  "chain_root_hash": "sha256:4bd69ad82a112d691468781922d962526cfc9182284c42f896e114de0f696055",
+  "sequence_number": 13
+ },
+ "pre_state_root": "sha256:ed8c55b65e20993ee231d7048c3feb915174fc9399a4798f609ee1ad1e5ef055",
+ "post_state_root": "sha256:ed8c55b65e20993ee231d7048c3feb915174fc9399a4798f609ee1ad1e5ef055",
+ "action": {
+  "tool": "buto/prediction.record",
+  "asserts": {
+   "e2.pred.by": "scripted/1",
+   "e2.pred.direction": "lower",
+   "e2.pred.rationale": "sha256:39b016ead87d16880caf86c94bb0307bdc8ae95806fd99f02c79f2760bc3c99e"
+  },
+  "resource": "buto-record/1/00000000000000000000000000000001/13"
+ },
+ "action_binding": {
+  "tool": "buto/prediction.record",
+  "args_hash": "sha256:e28769d951d5b5efdfb4d1e4a463bbf98d13788c63537d610788d9664b226e92",
+  "resource": "buto-record/1/00000000000000000000000000000001/13"
+ },
+ "beliefs": [
+  {
+   "belief_id": "e2.pred.by",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.pred.by",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "scripted/1"
+  },
+  {
+   "belief_id": "e2.pred.direction",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.pred.direction",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "lower"
+  },
+  {
+   "belief_id": "e2.pred.rationale",
+   "belief_class": "CERTIFIED",
+   "entity": "e2.pred.rationale",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "sha256:39b016ead87d16880caf86c94bb0307bdc8ae95806fd99f02c79f2760bc3c99e"
+  }
+ ],
+ "decision": {
+  "verdict": "ALLOW",
+  "reason_code": "COHERENT",
+  "conflicting_belief_id": null,
+  "entity": null,
+  "current": null,
+  "proposed": null
+ },
+ "coverage": {
+  "certified_modules": [
+   "buto-record/1"
+  ],
+  "exclusions": [
+   "scientific_validity",
+   "operator_identity",
+   "investigator_identity",
+   "machine_identity",
+   "wall_clock_time",
+   "record_completeness"
+  ]
+ },
+ "operator_version": "buto/0.2.0",
+ "key_tier": "ephemeral",
+ "verification_tier": "local",
+ "witnesses": [],
+ "signature": {
+  "algorithm": "ed25519",
+  "public_key": "YLwIdHrzThXLkllnyNNVLiZCmHsV-21GLFDg8Fezt0U",
+  "signature": "tUNhwmLKDJFq74Sc2T4DrnGz1qeDOc9dr9dRQvT-pq2Q4BNFNea0prmomU-2DMmKGCqTXHSAxfp3W-DYXBpHDg"
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "schema_version": "action-receipt/v0",
+ "receipt_id": "b57f4baa-68c7-3eb5-beb2-d68f91461ede",
+ "created_at": "2026-01-01T00:00:12Z",
+ "chain": {
+  "prev_receipt_hash": "sha256:a2911d32dfca739acbad6264fa5437f356edc7b58d3bea745b3a23a22cbe5b07",
+  "chain_root_hash": "sha256:4bd69ad82a112d691468781922d962526cfc9182284c42f896e114de0f696055",
+  "sequence_number": 11
+ },
+ "pre_state_root": "sha256:e89229ae0e657a5dda50cdb6735e90adb0aed8db70d88b5383a0db24a06bc21b",
+ "post_state_root": "sha256:e89229ae0e657a5dda50cdb6735e90adb0aed8db70d88b5383a0db24a06bc21b",
+ "action": {
+  "tool": "buto/replication.run",
+  "asserts": {
+   "r11.draw.digest": "sha256:b49b3dab330d87090547ea74be078f0faf21f49b5150322e35f79f1806004c7f",
+   "r11.draw.key": "ed192d0ebbfd0fdc6d91aaefdd084f58d0ee6158d70b597b067bb1854a4e1a17",
+   "r11.episode": "1",
+   "r11.metric.child.addressed_mse": "0.0009604944399703191",
+   "r11.metric.child.overall_mse": "0.0015678487681790847",
+   "r11.metric.child.post_edit_mse": "0.0015806127877963825",
+   "r11.metric.child.unrelated_mse": "0.0016692011232000952",
+   "r11.metric.parent.addressed_mse": "0.0010456476099357439",
+   "r11.metric.parent.overall_mse": "0.0016747740199136477",
+   "r11.metric.parent.post_edit_mse": "0.001690879453647654",
+   "r11.metric.parent.unrelated_mse": "0.001783055431320788",
+   "r11.result.direction": "lower",
+   "r11.result.prediction_held": "yes",
+   "r11.result.worlds_child_better": "170"
+  },
+  "resource": "buto-record/1/00000000000000000000000000000001/11"
+ },
+ "action_binding": {
+  "tool": "buto/replication.run",
+  "args_hash": "sha256:ae0ee6e964b91ef241f804e77bffae68842d185e1640aa3d1fbe01010c093c61",
+  "resource": "buto-record/1/00000000000000000000000000000001/11"
+ },
+ "beliefs": [
+  {
+   "belief_id": "r11.draw.digest",
+   "belief_class": "CERTIFIED",
+   "entity": "r11.draw.digest",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "sha256:b49b3dab330d87090547ea74be078f0faf21f49b5150322e35f79f1806004c7f"
+  },
+  {
+   "belief_id": "r11.draw.key",
+   "belief_class": "CERTIFIED",
+   "entity": "r11.draw.key",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "ed192d0ebbfd0fdc6d91aaefdd084f58d0ee6158d70b597b067bb1854a4e1a17"
+  },
+  {
+   "belief_id": "r11.metric.child.addressed_mse",
+   "belief_class": "CERTIFIED",
+   "entity": "r11.metric.child.addressed_mse",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "0.0009604944399703191"
+  },
+  {
+   "belief_id": "r11.metric.child.overall_mse",
+   "belief_class": "CERTIFIED",
+   "entity": "r11.metric.child.overall_mse",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "0.0015678487681790847"
+  },
+  {
+   "belief_id": "r11.metric.child.post_edit_mse",
+   "belief_class": "CERTIFIED",
+   "entity": "r11.metric.child.post_edit_mse",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "0.0015806127877963825"
+  },
+  {
+   "belief_id": "r11.metric.child.unrelated_mse",
+   "belief_class": "CERTIFIED",
+   "entity": "r11.metric.child.unrelated_mse",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "0.0016692011232000952"
+  },
+  {
+   "belief_id": "r11.metric.parent.addressed_mse",
+   "belief_class": "CERTIFIED",
+   "entity": "r11.metric.parent.addressed_mse",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "0.0010456476099357439"
+  },
+  {
+   "belief_id": "r11.metric.parent.overall_mse",
+   "belief_class": "CERTIFIED",
+   "entity": "r11.metric.parent.overall_mse",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "0.0016747740199136477"
+  },
+  {
+   "belief_id": "r11.metric.parent.post_edit_mse",
+   "belief_class": "CERTIFIED",
+   "entity": "r11.metric.parent.post_edit_mse",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "0.001690879453647654"
+  },
+  {
+   "belief_id": "r11.metric.parent.unrelated_mse",
+   "belief_class": "CERTIFIED",
+   "entity": "r11.metric.parent.unrelated_mse",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "0.001783055431320788"
+  },
+  {
+   "belief_id": "r11.result.direction",
+   "belief_class": "CERTIFIED",
+   "entity": "r11.result.direction",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "lower"
+  },
+  {
+   "belief_id": "r11.result.prediction_held",
+   "belief_class": "CERTIFIED",
+   "entity": "r11.result.prediction_held",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "yes"
+  },
+  {
+   "belief_id": "r11.result.worlds_child_better",
+   "belief_class": "CERTIFIED",
+   "entity": "r11.result.worlds_child_better",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "170"
+  }
+ ],
+ "decision": {
+  "verdict": "ALLOW",
+  "reason_code": "COHERENT",
+  "conflicting_belief_id": null,
+  "entity": null,
+  "current": null,
+  "proposed": null
+ },
+ "coverage": {
+  "certified_modules": [
+   "buto-record/1"
+  ],
+  "exclusions": [
+   "scientific_validity",
+   "operator_identity",
+   "investigator_identity",
+   "machine_identity",
+   "wall_clock_time",
+   "record_completeness"
+  ]
+ },
+ "operator_version": "buto/0.2.0",
+ "key_tier": "ephemeral",
+ "verification_tier": "local",
+ "witnesses": [],
+ "signature": {
+  "algorithm": "ed25519",
+  "public_key": "YLwIdHrzThXLkllnyNNVLiZCmHsV-21GLFDg8Fezt0U",
+  "signature": "8XXAYGb9fWo_kNdR0tOEAjZ4s53BAyUiVGSB5L1rHOri0xIql7TYFg-YnEgOGu9jomimVyyYd9EOApNCdcLfBg"
+ }
+}

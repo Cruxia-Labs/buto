@@ -1,0 +1,57 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "buto"
+version = "0.2.0"
+description = "A ten-minute open research loop. Predict, train, test, conclude. A stranger recomputes every number."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Mars Ausili" }]
+keywords = ["research", "reproducibility", "receipts", "verification", "pre-registration"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Operating System :: MacOS",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = [
+  "numpy>=2",
+  "cryptography>=41",
+  "er1-verify>=1.0.1,<2",
+]
+
+[project.optional-dependencies]
+claude = ["anthropic"]
+openai = ["openai"]
+
+[project.scripts]
+buto = "buto.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/buto"]
+
+[tool.hatch.build.targets.sdist]
+only-include = [
+  "src",
+  "tests",
+  "checker",
+  "scripts",
+  "RECORD_SPEC.md",
+  "BENCHMARKS.md",
+  "README.md",
+  "SECURITY.md",
+  "CONTRIBUTING.md",
+  "LICENSE",
+  "NOTICE",
+  "pyproject.toml",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

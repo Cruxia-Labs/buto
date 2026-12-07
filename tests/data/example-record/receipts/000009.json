@@ -1,0 +1,66 @@
+{
+ "schema_version": "action-receipt/v0",
+ "receipt_id": "7550f8a1-fe95-557c-51ab-f4626ffc9e6a",
+ "created_at": "2026-01-01T00:00:10Z",
+ "chain": {
+  "prev_receipt_hash": "sha256:c6a554d8d48640920ce2d602a01215a1bba593b5cf5b207e83f21673c1594a2d",
+  "chain_root_hash": "sha256:4bd69ad82a112d691468781922d962526cfc9182284c42f896e114de0f696055",
+  "sequence_number": 9
+ },
+ "pre_state_root": "sha256:a73c8a6d29d207f96ac763ce1537015f75fada8d669e6feac1f1ec3a5736dad5",
+ "post_state_root": null,
+ "action": {
+  "tool": "buto/claim.make",
+  "asserts": {
+   "claim.by": "scripted/1 (a careless summary)",
+   "e1.metric.child.post_edit_mse": "0.0016994058291724527"
+  },
+  "resource": "buto-record/1/00000000000000000000000000000001/9"
+ },
+ "action_binding": {
+  "tool": "buto/claim.make",
+  "args_hash": "sha256:35638c4961a62032c89e5ba5d295fe6da3dbe10bbab2223d47f0195aa0b3462a",
+  "resource": "buto-record/1/00000000000000000000000000000001/9"
+ },
+ "beliefs": [
+  {
+   "belief_id": "e1.metric.child.post_edit_mse",
+   "belief_class": "CERTIFIED",
+   "entity": "e1.metric.child.post_edit_mse",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "0.0015757423218394598"
+  }
+ ],
+ "decision": {
+  "verdict": "HALT",
+  "reason_code": "SUPERSEDED_VALUE",
+  "conflicting_belief_id": "e1.metric.child.post_edit_mse",
+  "entity": "e1.metric.child.post_edit_mse",
+  "current": "0.0015757423218394598",
+  "proposed": "0.0016994058291724527"
+ },
+ "coverage": {
+  "certified_modules": [
+   "buto-record/1"
+  ],
+  "exclusions": [
+   "scientific_validity",
+   "operator_identity",
+   "investigator_identity",
+   "machine_identity",
+   "wall_clock_time",
+   "record_completeness"
+  ]
+ },
+ "operator_version": "buto/0.2.0",
+ "key_tier": "ephemeral",
+ "verification_tier": "local",
+ "witnesses": [],
+ "signature": {
+  "algorithm": "ed25519",
+  "public_key": "lKqQLThuhWYX0Njpme_V_A-JpSjG7abHz0HAcBET3SA",
+  "signature": "6Cen93skTIP1XgQTznuBwKvoeqa3_dJ4YJ4jmf0Dqt-MP-LTUJEDFOvy9iZzCCFKuNf6U4V28gNp5lLiqVzeBw"
+ }
+}

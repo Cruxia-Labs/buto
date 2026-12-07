@@ -1,0 +1,18 @@
+{
+ "digest": "sha256:c843cd33203c3609e5131553d0a30614bfe2212406dc50cf3906998fc74f1883",
+ "example_record_entries": 22,
+ "example_record_head": "sha256:282682fc0c67499696bee31f33c9f14774979997b3e617db840ab88f3f9d7e45",
+ "measures": {
+  "addressed_mse": "0.0010558245306782137",
+  "overall_mse": "0.0016774763099447435",
+  "post_edit_mse": "0.0016902254986527609",
+  "unrelated_mse": "0.0017808542083634065"
+ },
+ "model": "sha256:14b7bd1e8a501cdb88980f128e589139ec2c8dcd6c946a87dc1e09b32cd60325",
+ "per_world_sum_first_3": [
+  "0.7045184040213359",
+  "0.7253541983046244",
+  "0.5781944143190605"
+ ],
+ "worlds": "worlds(SHA-256('buto/example/1' || 0x00), 256, 32)"
+}

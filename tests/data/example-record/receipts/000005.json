@@ -1,0 +1,105 @@
+{
+ "schema_version": "action-receipt/v0",
+ "receipt_id": "e2001a2d-3ef9-9975-8fb2-b0a3c1e024ac",
+ "created_at": "2026-01-01T00:00:06Z",
+ "chain": {
+  "prev_receipt_hash": "sha256:85e696ccae01b50e30d004cf577e3feae7d241de75d1649250b3d9a0c07bafa9",
+  "chain_root_hash": "sha256:4bd69ad82a112d691468781922d962526cfc9182284c42f896e114de0f696055",
+  "sequence_number": 5
+ },
+ "pre_state_root": "sha256:e571e2557fb5b07588b6dbc4dd6129ea50a431723d4d7a69ff06d152eabf0da7",
+ "post_state_root": "sha256:e571e2557fb5b07588b6dbc4dd6129ea50a431723d4d7a69ff06d152eabf0da7",
+ "action": {
+  "tool": "buto/run.eval",
+  "asserts": {
+   "e1.metric.child.addressed_mse": "0.0009564037015746082",
+   "e1.metric.child.overall_mse": "0.0015621166504250787",
+   "e1.metric.child.post_edit_mse": "0.0015757423218394598",
+   "e1.metric.child.unrelated_mse": "0.0016642192675915873",
+   "eval.subject": "child"
+  },
+  "resource": "buto-record/1/00000000000000000000000000000001/5"
+ },
+ "action_binding": {
+  "tool": "buto/run.eval",
+  "args_hash": "sha256:ecac199a384f9deef8d11efcca0185cb272be6953673640919d5f59c00c46d27",
+  "resource": "buto-record/1/00000000000000000000000000000001/5"
+ },
+ "beliefs": [
+  {
+   "belief_id": "e1.metric.child.addressed_mse",
+   "belief_class": "CERTIFIED",
+   "entity": "e1.metric.child.addressed_mse",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "0.0009564037015746082"
+  },
+  {
+   "belief_id": "e1.metric.child.overall_mse",
+   "belief_class": "CERTIFIED",
+   "entity": "e1.metric.child.overall_mse",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "0.0015621166504250787"
+  },
+  {
+   "belief_id": "e1.metric.child.post_edit_mse",
+   "belief_class": "CERTIFIED",
+   "entity": "e1.metric.child.post_edit_mse",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "0.0015757423218394598"
+  },
+  {
+   "belief_id": "e1.metric.child.unrelated_mse",
+   "belief_class": "CERTIFIED",
+   "entity": "e1.metric.child.unrelated_mse",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "0.0016642192675915873"
+  },
+  {
+   "belief_id": "eval.subject",
+   "belief_class": "CERTIFIED",
+   "entity": "eval.subject",
+   "rule": "equals",
+   "source_kind": "deterministic",
+   "status": "active",
+   "value": "child"
+  }
+ ],
+ "decision": {
+  "verdict": "ALLOW",
+  "reason_code": "COHERENT",
+  "conflicting_belief_id": null,
+  "entity": null,
+  "current": null,
+  "proposed": null
+ },
+ "coverage": {
+  "certified_modules": [
+   "buto-record/1"
+  ],
+  "exclusions": [
+   "scientific_validity",
+   "operator_identity",
+   "investigator_identity",
+   "machine_identity",
+   "wall_clock_time",
+   "record_completeness"
+  ]
+ },
+ "operator_version": "buto/0.2.0",
+ "key_tier": "ephemeral",
+ "verification_tier": "local",
+ "witnesses": [],
+ "signature": {
+  "algorithm": "ed25519",
+  "public_key": "lKqQLThuhWYX0Njpme_V_A-JpSjG7abHz0HAcBET3SA",
+  "signature": "0hlKqi7Dn2IS6JxMliFDwK4TI918-NthqDl9r81oKl_BQxSJwQmSEhYE4Vit67knvtjP5hvoFF8HG6jYclf4Cw"
+ }
+}
