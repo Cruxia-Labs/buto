@@ -1,5 +1,10 @@
 # buto
 
+[![PyPI](https://img.shields.io/badge/PyPI-buto_0.2.0-EB0F10?style=flat-square)](https://pypi.org/project/buto/)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-111111?style=flat-square)](LICENSE)
+[![Determinism: Bit-Exact CPU](https://img.shields.io/badge/Determinism-Bit--Exact_CPU-111111?style=flat-square)](#what-a-passing-check-means)
+[![Telemetry: Zero](https://img.shields.io/badge/Telemetry-Zero_Egress-111111?style=flat-square)](#how-it-works-in-five-sentences)
+
 **A research loop you can check in ten minutes.** buto runs one small
 machine-learning study on your laptop: it records a prediction, trains a model,
 tests it on data that did not exist when the prediction was made, and records a
@@ -166,3 +171,7 @@ fast instead of compiling.
   x86-64 run was in an emulator; real hardware runs in CI once the repository is public.
 
 Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+---
+
+**Cruxia-Labs Ecosystem:** [`cruxia`](https://github.com/Cruxia-Labs/cruxia) · [`onesesh`](https://github.com/Cruxia-Labs/onesesh) · [`collexiv-capsules`](https://github.com/Cruxia-Labs/collexiv-capsules) · [`er1-spec`](https://github.com/Cruxia-Labs/er1-spec) · [`sagrada-linter`](https://github.com/Cruxia-Labs/sagrada-linter) · [`sagrada-distill`](https://github.com/Cruxia-Labs/sagrada-distill) · [`sagrada-mcp`](https://github.com/Cruxia-Labs/sagrada-mcp) · [`campanile`](https://github.com/Cruxia-Labs/campanile)
