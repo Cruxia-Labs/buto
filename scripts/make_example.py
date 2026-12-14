@@ -29,6 +29,11 @@ from buto import episode, experiments, keys, minds, model, npy, store, stream, t
 
 RECORD_ID = "00000000000000000000000000000001"
 FIRST, SECOND = "buto example key: first", "buto example key: second"
+FIXED_RUNTIME = {
+    "runtime.numpy": "2.5.4",
+    "runtime.platform": "Darwin-arm64",
+    "runtime.python": "3.12.4",
+}
 
 
 class Clock:
@@ -62,6 +67,7 @@ class TypesDigits:
 
 
 def build(dest: str) -> store.Record:
+    episode.runtime = lambda: dict(FIXED_RUNTIME)
     clock = Clock()
     record = store.Record.create(dest, RECORD_ID)
     scripted = minds.get("scripted")
